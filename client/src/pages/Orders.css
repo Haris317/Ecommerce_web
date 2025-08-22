@@ -1,0 +1,217 @@
+/* Order Page Styling */
+.back-button {
+  display: inline-flex;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  color: #555;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.back-button:hover {
+  color: #0d6efd;
+}
+
+.back-button svg {
+  margin-right: 0.5rem;
+}
+
+/* Error state styling */
+.order-error-container {
+  text-align: center;
+  padding: 3rem 1rem;
+  background-color: #f8f9fa;
+  border-radius: 0.5rem;
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.05);
+  margin: 2rem auto;
+  max-width: 700px;
+}
+
+.order-error-icon {
+  font-size: 3rem;
+  color: #dc3545;
+  margin-bottom: 1rem;
+}
+
+.order-error-title {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: #343a40;
+}
+
+.order-error-message {
+  color: #6c757d;
+  margin-bottom: 1.5rem;
+}
+
+.retry-button {
+  background-color: #0d6efd;
+  color: white;
+  border: none;
+  padding: 0.5rem 1.5rem;
+  border-radius: 0.25rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.retry-button:hover {
+  background-color: #0b5ed7;
+  transform: translateY(-2px);
+}
+
+.retry-button:disabled {
+  background-color: #6c757d;
+  cursor: not-allowed;
+}
+
+/* Progress tracker styling */
+.order-progress {
+  margin-bottom: 2rem;
+}
+
+.progress-bar {
+  height: 10px !important;
+  transition: width 0.6s ease;
+}
+
+.progress-labels {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 0.5rem;
+}
+
+.progress-label {
+  font-size: 0.8rem;
+  color: #6c757d;
+  position: relative;
+  text-align: center;
+}
+
+.progress-label.active {
+  color: #198754;
+  font-weight: 600;
+}
+
+/* Order details card styling */
+.order-card {
+  border: none;
+  box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+  margin-bottom: 1.5rem;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.order-card:hover {
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1);
+  transform: translateY(-3px);
+}
+
+.order-card .card-header {
+  background-color: #f8f9fa;
+  border-bottom: 1px solid #e9ecef;
+  font-weight: 600;
+}
+
+.list-group-item {
+  border-left: none;
+  border-right: none;
+}
+
+.shipping-info p,
+.payment-info p {
+  margin-bottom: 0.5rem;
+}
+
+/* Order items styling */
+.order-item {
+  display: flex;
+  align-items: center;
+  padding: 1rem;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.order-item-image {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 0.25rem;
+}
+
+.order-item-details {
+  flex-grow: 1;
+  padding: 0 1rem;
+}
+
+.order-item-price {
+  font-weight: 600;
+  text-align: right;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .order-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .order-item-image {
+    margin-bottom: 1rem;
+  }
+  
+  .order-item-price {
+    text-align: left;
+    margin-top: 0.5rem;
+  }
+}
+
+/* Order summary card */
+.order-summary {
+  position: sticky;
+  top: 2rem;
+}
+
+.order-summary .list-group-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.75rem 1.25rem;
+}
+
+.order-summary .list-group-item:last-child {
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+/* Status badges */
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.35em 0.65em;
+  font-size: 0.85em;
+  font-weight: 600;
+  line-height: 1;
+  color: #fff;
+  white-space: nowrap;
+  border-radius: 50rem;
+}
+
+.status-badge svg {
+  margin-right: 0.35em;
+}
+
+.status-badge.badge-processing {
+  background-color: #ffc107;
+  color: #212529;
+}
+
+.status-badge.badge-shipped {
+  background-color: #0d6efd;
+}
+
+.status-badge.badge-delivered {
+  background-color: #198754;
+}
+
+.status-badge.badge-cancelled {
+  background-color: #dc3545;
+} 

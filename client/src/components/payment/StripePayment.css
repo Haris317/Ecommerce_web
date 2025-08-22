@@ -1,0 +1,183 @@
+/* Stripe Payment Component Styles */
+.stripe-form {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 2rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e2e8f0;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.payment-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 2rem;
+  color: #2d3748;
+}
+
+.payment-header svg {
+  color: #ff00a9;
+  font-size: 1.5rem;
+}
+
+.payment-header h3 {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.card-element-container {
+  background: #f8fafc;
+  border: 2px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+  transition: all 0.2s ease;
+}
+
+.card-element-container:focus-within {
+  border-color: #ff00a9;
+  box-shadow: 0 0 0 3px rgba(255, 0, 169, 0.1);
+}
+
+.payment-amount {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #2d3748;
+  padding: 1rem;
+  background: linear-gradient(135deg, #ff00a9, #e6009a);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.pay-button {
+  width: 100%;
+  background: linear-gradient(135deg, #ff00a9 0%, #e6009a 100%);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 1rem 2rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  box-shadow: 0 4px 15px rgba(255, 0, 169, 0.3);
+  margin-bottom: 1rem;
+}
+
+.pay-button:hover:not(:disabled) {
+  background: linear-gradient(135deg, #e6009a 0%, #cc0088 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(255, 0, 169, 0.4);
+}
+
+.pay-button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.payment-spinner {
+  width: 20px;
+  height: 20px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-top: 2px solid white;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+.payment-security {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  color: #718096;
+  font-size: 0.875rem;
+  text-align: center;
+}
+
+.payment-security svg {
+  color: #38a169;
+}
+
+.payment-loading {
+  text-align: center;
+  padding: 2rem;
+  color: #4a5568;
+  font-size: 1.1rem;
+}
+
+/* Stripe Element Styling */
+.StripeElement {
+  padding: 0.75rem;
+  border-radius: 8px;
+}
+
+.StripeElement--focus {
+  box-shadow: 0 0 0 2px rgba(255, 0, 169, 0.2);
+}
+
+.StripeElement--invalid {
+  border-color: #e53e3e;
+}
+
+/* Animations */
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+  .stripe-form {
+    background: #1a202c;
+    border-color: #4a5568;
+  }
+  
+  .payment-header {
+    color: #f7fafc;
+  }
+  
+  .card-element-container {
+    background: #2d3748;
+    border-color: #4a5568;
+  }
+  
+  .payment-amount {
+    color: #f7fafc;
+  }
+  
+  .payment-loading {
+    color: #cbd5e0;
+  }
+}
+
+/* Mobile responsiveness */
+@media (max-width: 480px) {
+  .stripe-form {
+    padding: 1.5rem;
+    margin: 1rem;
+  }
+  
+  .payment-header h3 {
+    font-size: 1.25rem;
+  }
+  
+  .pay-button {
+    padding: 0.875rem 1.5rem;
+    font-size: 1rem;
+  }
+}
